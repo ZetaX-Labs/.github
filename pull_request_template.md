@@ -8,7 +8,7 @@
 
 ## Spec
 
-<!-- Spec IDs this implements or touches (e.g. UC-03, INV-12), or "none". -->
+<!-- Spec IDs this implements or touches (e.g. UC-03), or "none". -->
 
 ## What to focus on
 

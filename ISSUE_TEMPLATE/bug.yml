@@ -13,7 +13,7 @@ body:
     id: expected
     attributes:
       label: What should happen
-      description: Cite spec IDs (e.g. UC-03, INV-12) if the expected behaviour comes from the spec.
+      description: Cite spec IDs (e.g. UC-03) if the expected behaviour comes from the spec.
     validations:
       required: true
   - type: textarea

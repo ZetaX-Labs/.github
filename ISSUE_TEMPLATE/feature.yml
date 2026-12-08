@@ -13,7 +13,7 @@ body:
     id: spec
     attributes:
       label: Spec
-      description: Spec IDs this implements (e.g. UC-03, INV-12), or "none".
+      description: Spec IDs this implements (e.g. UC-03), or "none".
   - type: textarea
     id: done
     attributes:
